@@ -1,0 +1,5 @@
+<Solution>
+  <Project Path="RepositoryPatternWithUnitOfWork.API/RepositoryPatternWithUnitOfWork.API.csproj" />
+  <Project Path="RepositoryPatternWithUnitOfWork.Core/RepositoryPatternWithUnitOfWork.Core.csproj" />
+  <Project Path="RepositoryPatternWithUnitOfWork.EF/RepositoryPatternWithUnitOfWork.EF.csproj" />
+</Solution>
